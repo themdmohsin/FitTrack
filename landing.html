@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack - Your Fitness Companion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .logo.shrink {
+            font-size:2.3rem;
+        }
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0a0f2e;
+    color: #fff;
+}
+
+h3 {
+    margin-bottom: 1rem;
+}
+
+.hero {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    padding: 2rem;
+    text-align: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    z-index: 1000;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+}
+
+.logo {
+    font-size: 4.5rem;
+    font-weight: 600;
+}
+
+.logo.shrink {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.nav-btn {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.5rem 1.2rem;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 3rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.cta-button {
+    background: #fff;
+    color: #0a0f2e;
+    padding: 0.9rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background: #eee;
+    transform: translateY(-2px);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 3rem 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.feature-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    color: #aaa;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+    </style>        
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo" id="logo">FitTrack</div>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Achieve Your Best Self</h1>
+            <p>Track workouts, manage nutrition, and reach your goals with personalized fitness plans built just for you.</p>
+            <a href="new-user.html" class="cta-button">Get Started</a>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>Personalized Workouts</h3>
+            <p>Custom training plans designed to match your goals and fitness level.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Nutrition Tracking</h3>
+            <p>Meal suggestions and calorie targets to keep you on track.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Progress Monitoring</h3>
+            <p>Track your improvements with simple visual tools and insights.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Tracking</h3>
+            <p>Log your daily actions and progress.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Goal Setting</h3>
+            <p>Create short-term and long-term fitness goals, and let FitTrack guide you toward achieving them step by step.</p>
+        </div>
+
+        <div class="feature-card">
+         <h3>Community Support</h3>
+         <p>Join a community of like‑minded fitness enthusiasts, share progress, and stay motivated together.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 FitTrack. All rights reserved.</p>
+    </footer>
+        <script>
+    // Shrink logo on scroll
+    const logo = document.getElementById('logo');
+    window.addEventListener('scroll', () => {
+      if(window.scrollY > 50){
+        logo.classList.add('shrink');
+      } else{
+        logo.classList.remove('shrink');
+      }
+    });
+  </script> 
+</body>
+</html>
